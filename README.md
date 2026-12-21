@@ -5,7 +5,6 @@ Heart rate and rough SpO₂ from a MAX30102 PPG sensor during motion, using a No
 Course project for **Digital Signal Processing Practice**, IIITDM Kancheepuram.
 
 ---
-
 ## The problem
 
 A PPG sensor shines light into the skin and measures how much comes back. Each heartbeat changes the blood volume under the sensor, so the returned light pulses slightly. When the arm moves, the sensor shifts on the skin and the returned light changes far more than the pulse does. The motion artifact is as large as the heartbeat and sits in the same frequency band, so a normal band-pass filter cannot separate them.
