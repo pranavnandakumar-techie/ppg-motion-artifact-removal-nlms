@@ -150,12 +150,10 @@ Record with a reference oximeter alongside the sensor and run a deliberate motio
 If a channel saturates (counts reach 262000), the script warns you. Lower `LED_CURRENT` in the sketch.
 
 ## Authors
-
-- Lavanya
-- V. Vinisha
 - Pranav Nandakumar
+- V. Vinisha
 - R Nikhil Kumar
-- Amrutha
+
 
 ## License
 
